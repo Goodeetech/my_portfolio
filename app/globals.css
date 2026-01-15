@@ -143,3 +143,6 @@
 .spin-smooth {
   animation: spin-smooth linear infinite;
 }
+html {
+  scroll-behavior: smooth;
+}

@@ -52,7 +52,7 @@ const Projects = [
 
 export const Project = () => {
   return (
-    <div className="mx-6 pb-6">
+    <div className="mx-6 pb-6" id="projects">
       <div>
         <div className="flex flex-col items-center gap-4 justify-center">
           <h2 className="uppercase bg-gradient-to-r from-emerald-300 to-sky-400 text-transparent bg-clip-text text-xl tracking-widest">
